@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0345/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 中論略義
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B09/B09n0046.xml
+    old_id: B09n0046
+hash: sha256:50c7675cc622c07e3037e11520aa954412adffa9c8ce748fca72dfd2c80d155d

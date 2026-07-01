@@ -1,0 +1,316 @@
+canonical_identifier: bkk:krp/KR6v0345/v1
+canonical_location: https://kanripo.org/bkk/KR6v0345/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 中論略義
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B09/B09n0046.xml
+    old_id: B09n0046
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0345_000.yaml, hash: 'sha256:50c7675cc622c07e3037e11520aa954412adffa9c8ce748fca72dfd2c80d155d'}
+  - {seq: 1, filename: KR6v0345_001.yaml, hash: 'sha256:89b5e5379590eabfcd10171c46e1ef8f95b6e39bc913e3cf7bd444a055967902'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0345_001.markers.yaml, hash: 'sha256:f33f562f2ec9325af10c5b52c32fe605011aec9de1a7f0e8365ccd1d9bb01205'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 5033
+  label: 中論略義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-1
+    span:
+    - body
+    - 3
+    - 3
+  label: 引言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-2
+    span:
+    - body
+    - 129
+    - 129
+  label: 觀緣品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-3
+    span:
+    - body
+    - 1320
+    - 1320
+  label: 觀去來品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-4
+    span:
+    - body
+    - 1764
+    - 1764
+  label: 觀根品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-5
+    span:
+    - body
+    - 2241
+    - 2241
+  label: 觀蘊品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-6
+    span:
+    - body
+    - 2352
+    - 2352
+  label: 觀界品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-7
+    span:
+    - body
+    - 2450
+    - 2450
+  label: 觀貪、貪者品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-8
+    span:
+    - body
+    - 2592
+    - 2592
+  label: 觀生、住、滅品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-9
+    span:
+    - body
+    - 2708
+    - 2708
+  label: 觀作、作者品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-10
+    span:
+    - body
+    - 2769
+    - 2769
+  label: 觀本住品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-11
+    span:
+    - body
+    - 2874
+    - 2874
+  label: 觀火薪品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-12
+    span:
+    - body
+    - 2999
+    - 2999
+  label: 觀前際、後際品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-13
+    span:
+    - body
+    - 3081
+    - 3081
+  label: 觀自作、他作品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-14
+    span:
+    - body
+    - 3479
+    - 3479
+  label: 觀行品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-15
+    span:
+    - body
+    - 3594
+    - 3594
+  label: 觀會合品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-16
+    span:
+    - body
+    - 3651
+    - 3651
+  label: 觀自性品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-17
+    span:
+    - body
+    - 3717
+    - 3717
+  label: 觀縛解品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-18
+    span:
+    - body
+    - 3799
+    - 3799
+  label: 觀業品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-19
+    span:
+    - body
+    - 3867
+    - 3867
+  label: 觀我法品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-20
+    span:
+    - body
+    - 3945
+    - 3945
+  label: 觀時品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-21
+    span:
+    - body
+    - 4008
+    - 4008
+  label: 觀聚集品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-22
+    span:
+    - body
+    - 4146
+    - 4146
+  label: 觀成壞品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-23
+    span:
+    - body
+    - 4229
+    - 4229
+  label: 觀如來品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-24
+    span:
+    - body
+    - 4299
+    - 4299
+  label: 觀顛倒品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-25
+    span:
+    - body
+    - 4376
+    - 4376
+  label: 觀聖諦品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-26
+    span:
+    - body
+    - 4552
+    - 4552
+  label: 觀涅槃品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-27
+    span:
+    - body
+    - 4602
+    - 4602
+  label: 觀十二有支品略義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0345_B_001-mulu-28
+    span:
+    - body
+    - 4717
+    - 4717
+  label: 觀見品略義
+  type: mulu
+  level: 1
+hash: sha256:1c9b7ee2615d2bf787e280fa2c6d1cbc96be62a3ee3a85ae7f5ab40be65345c6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: B
