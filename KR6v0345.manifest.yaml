@@ -14,9 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6v0345_000.yaml, hash: 'sha256:50c7675cc622c07e3037e11520aa954412adffa9c8ce748fca72dfd2c80d155d'}
-  - {seq: 1, filename: KR6v0345_001.yaml, hash: 'sha256:89b5e5379590eabfcd10171c46e1ef8f95b6e39bc913e3cf7bd444a055967902'}
+  - {seq: 1, filename: KR6v0345_001.yaml, hash: 'sha256:e7f22c08531d4510cac8317276358b80feb4e318ab5c211cad11053ba9f32c31'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0345_001.markers.yaml, hash: 'sha256:f33f562f2ec9325af10c5b52c32fe605011aec9de1a7f0e8365ccd1d9bb01205'}
+  - {seq: 0, role: markers, filename: assets/KR6v0345_000.markers.yaml, hash: 'sha256:f31f02c2c63c0f31403cd40e957474e95070b7c27a819260733d15dd99eaba26'}
+  - {seq: 1, role: markers, filename: assets/KR6v0345_001.markers.yaml, hash: 'sha256:6c88f3715f793c8a84ea93075defad9d97c21256bbc253746ca76756f8a83133'}
 table_of_contents:
 - ref:
     seq: 1
@@ -308,9 +309,6 @@ table_of_contents:
   label: 觀見品略義
   type: mulu
   level: 1
-hash: sha256:1c9b7ee2615d2bf787e280fa2c6d1cbc96be62a3ee3a85ae7f5ab40be65345c6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7c79d46e438df9ad723cfa83b0410da2bf6cd76629459093d2ae81cc91573664
 editions:
 - short: B
